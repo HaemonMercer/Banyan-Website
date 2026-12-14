@@ -1,9 +1,7 @@
-# Banyan web demo
+# Banyan 網頁試用版
 
-Live: https://haemonmercer.github.io/Banyan-Website/
+網址：https://haemonmercer.github.io/Banyan-Website/
 
-A browser-only build of [Banyan](https://github.com/HaemonMercer/Banyan) — notes, journal, Desk (whiteboard, documents, slides, spreadsheets, tasks) and Drawer (reference library).
+[Banyan](https://github.com/HaemonMercer/Banyan) 的網頁試用版，不需要伺服器。所有修改只存在你自己的瀏覽器（IndexedDB）；點左上的「試用」可以重設示範內容。
 
-Everything you change is stored in your own browser (localStorage). Use **Reset** at the bottom of the page to restore the sample content.
-
-This repo only holds the built static files (`npm run build:demo` in the Banyan source).
+這個 repo 只放建置好的檔案，由 Banyan 原始碼的 `scripts/publish-demo.sh` 產生，不要直接改。
